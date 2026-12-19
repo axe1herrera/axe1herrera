@@ -1,52 +1,118 @@
-[![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)](https://www.youtube.com/watch?v=SDkAGkd4NLc) 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<h1 align="center"><b>Hi, I'm Axel Herrera </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<!-- ============ HEADER ============ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:2B1B2E,45:714B67,100:00A09D&text=Axel%20Herrera&fontColor=FFFFFF&fontSize=64&fontAlignY=38&desc=Odoo%20Developer%20%C2%B7%20Functional%20Consultant&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Axel Herrera, Odoo Developer and Functional Consultant" />
+</p>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23714B67&size=30&center=true&vCenter=true&width=800&height=150&lines=Odoo+Backend+Developer;ERP+Implementation+%26+Customization;Python+%26+PostgreSQL+Enthusiast;Computer+Systems+Engineer;Active+Learner/Researcher">
+  <a href="https://github.com/axe1herrera">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=00A09D&center=true&vCenter=true&width=720&lines=From+business+process+to+working+code;Custom+Odoo+modules+%C2%B7+Python+%C2%B7+OWL;Migrations+%C2%B7+Integrations+%C2%B7+ERP+rollouts;Python+%26+PostgreSQL+enthusiast;Formula+1+%26+photography+lover" alt="Typing intro" />
   </a>
 </p>
 
-<img align="right" alt="Hacking" width="100" src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif">
-<br>
+<p align="center">
+  <a href="https://axel-herrera-portafolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-axel--herrera--portafolio-714B67?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:axeleno233@gmail.com"><img src="https://img.shields.io/badge/Email-axeleno233%40gmail.com-00A09D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=axe1herrera&label=Profile%20views&color=714B67&style=for-the-badge" alt="Profile views" />
+</p>
 
-- 🔭 I’m currently working on creating and customizing **Odoo ERP modules** to optimize business workflows.
-  
-- 🌱 I’m currently deepening my knowledge in **Python, PostgreSQL**, and Odoo's **OWL framework**.
-  
-- 📫 How to reach me: **axeleno233@gmail.com**
-  
-- 🏎️ Formula 1 and photography lover 📷.
+<br />
 
-<br>
+<!-- ============ ABOUT ============ -->
+<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" alt="Coding" />
 
-<h2>⚙️ Technologies & Tools</h2>
-<span>
-  <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white"> 
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"> 
-  <img src="https://img.shields.io/badge/postgresql-4169e1?style=for-the-badge&logo=postgresql&logoColor=white"> 
-  <img src="https://img.shields.io/badge/XML-00599C?style=for-the-badge&logo=xml&logoColor=white"> 
-  
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"> 
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"> 
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"> 
-  
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"> 
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"> 
-  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff&style=for-the-badge"> 
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"> 
-</span>
+### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="" /> About me
 
-<br>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+I'm a **Computer Systems Engineer** who lives between two languages: the one a business speaks and the one Odoo runs on. I map how a company sells, buys, produces and gets paid, then turn it into **configuration and custom modules** that people actually use.
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif">
-</div>
+- 🔭 Building and customizing **Odoo ERP modules** to streamline real business workflows
+- 🌱 Going deeper into **Python, PostgreSQL** and Odoo's **OWL framework**
+- 🔁 Doing both sides of every project: **functional design** and **technical development**
+- 🏎️ Formula 1 and 📷 photography outside the terminal
+
+<br clear="right" />
+
+```python
+from odoo import models, fields
 
 
+class AxelHerrera(models.Model):
+    _name = "developer.profile"
+    _inherit = ["odoo.developer", "functional.consultant"]
+    _description = "Odoo developer who also speaks business"
 
+    role = fields.Char(default="Odoo Developer · Functional Consultant")
+    stack = fields.Many2many(default=["Python", "PostgreSQL", "XML", "OWL", "JavaScript"])
+    focus = fields.Selection([
+        ("modules", "Custom modules"),
+        ("migrations", "Version migrations"),
+        ("integrations", "APIs & external systems"),
+        ("rollouts", "ERP implementation"),
+    ])
+    learning = fields.Text(default="OWL internals · PostgreSQL performance")
+    hobbies = fields.Char(default="Formula 1 · Photography")
+```
 
-  
+<!-- ============ WHAT I DO ============ -->
+### 🧩 What I do
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🗂️ Functional</h4>
+      <ul>
+        <li>Business process analysis and mapping</li>
+        <li>Sales, Purchase, Inventory, Accounting, Manufacturing and PoS setup</li>
+        <li>Fiscal localization and e-invoicing</li>
+        <li>Key-user training with real data</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛠️ Technical</h4>
+      <ul>
+        <li>Custom modules: Python, ORM, XML views, OWL components</li>
+        <li>Data-only modules for Odoo Online (no server needed)</li>
+        <li>Version migrations with validated data</li>
+        <li>Integrations with stores, banks, carriers and APIs</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<!-- ============ STACK ============ -->
+### ⚙️ Technologies & Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo" height="40" />
+</p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,postgres,js,html,css,docker,git,github,linux,arch,windows,vscode&perline=12" alt="Tech stack" />
+  </a>
+</p>
+
+<!-- ============ STATS ============ -->
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=axe1herrera&show_icons=true&hide_border=true&bg_color=00000000&title_color=00A09D&icon_color=B07CA6&text_color=8B949E&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axe1herrera&layout=compact&hide_border=true&bg_color=00000000&title_color=00A09D&text_color=8B949E&langs_count=6" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=axe1herrera&hide_border=true&background=00000000&ring=714B67&fire=00A09D&currStreakLabel=00A09D&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=30363D" alt="GitHub streak" />
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/axe1herrera/axe1herrera/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/axe1herrera/axe1herrera/output/github-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/axe1herrera/axe1herrera/output/github-snake-dark.svg" alt="Snake eating my contribution graph" />
+  </picture>
+</p>
+
+<!-- ============ FOOTER ============ -->
+<p align="center">
+  <i>Del proceso al código.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00A09D,55:714B67,100:2B1B2E" width="100%" alt="" />
+</p>
