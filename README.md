@@ -1,11 +1,12 @@
 <!-- ============ HEADER ============ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:2B1B2E,45:714B67,100:00A09D&text=Axel%20Herrera&fontColor=FFFFFF&fontSize=64&fontAlignY=38&desc=Odoo%20Developer%20%C2%B7%20Functional%20Consultant&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Axel Herrera, Odoo Developer and Functional Consultant" />
-</p>
+<a href="https://www.youtube.com/watch?v=SDkAGkd4NLc"><img src="https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg" width="100%" alt="Matrix" /></a>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+
+<h1 align="center"><b>Hi, I'm Axel Herrera</b> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="" /></h1>
 
 <p align="center">
   <a href="https://github.com/axe1herrera">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=00A09D&center=true&vCenter=true&width=720&lines=From+business+process+to+working+code;Custom+Odoo+modules+%C2%B7+Python+%C2%B7+OWL;Migrations+%C2%B7+Integrations+%C2%B7+ERP+rollouts;Python+%26+PostgreSQL+enthusiast;Formula+1+%26+photography+lover" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=%3E+Odoo+Developer+%26+Functional+Consultant;From+business+process+to+working+code;Custom+Odoo+modules+%C2%B7+Python+%C2%B7+OWL;Migrations+%C2%B7+Integrations+%C2%B7+ERP+rollouts;Python+%26+PostgreSQL+enthusiast;Formula+1+%26+photography+lover" alt="Typing intro" />
   </a>
 </p>
 
@@ -20,7 +21,7 @@
 <!-- ============ ABOUT ============ -->
 <img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" alt="Coding" />
 
-### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="" /> About me
+### 👨‍💻 About me
 
 I'm a **Computer Systems Engineer** who lives between two languages: the one a business speaks and the one Odoo runs on. I map how a company sells, buys, produces and gets paid, then turn it into **configuration and custom modules** that people actually use.
 
@@ -52,6 +53,9 @@ class AxelHerrera(models.Model):
     hobbies = fields.Char(default="Formula 1 · Photography")
 ```
 
+<br />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+
 <!-- ============ WHAT I DO ============ -->
 ### 🧩 What I do
 
@@ -78,6 +82,9 @@ class AxelHerrera(models.Model):
   </tr>
 </table>
 
+<br />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+
 <!-- ============ STACK ============ -->
 ### ⚙️ Technologies & Tools
 
@@ -90,15 +97,18 @@ class AxelHerrera(models.Model):
   </a>
 </p>
 
+<br />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+
 <!-- ============ STATS ============ -->
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=axe1herrera&show_icons=true&hide_border=true&bg_color=00000000&title_color=00A09D&icon_color=B07CA6&text_color=8B949E&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axe1herrera&layout=compact&hide_border=true&bg_color=00000000&title_color=00A09D&text_color=8B949E&langs_count=6" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=axe1herrera&show_icons=true&hide_border=true&bg_color=00000000&title_color=00FF41&icon_color=39D353&text_color=8B949E&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axe1herrera&layout=compact&hide_border=true&bg_color=00000000&title_color=00FF41&text_color=8B949E&langs_count=6" alt="Top languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=axe1herrera&hide_border=true&background=00000000&ring=714B67&fire=00A09D&currStreakLabel=00A09D&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=30363D" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=axe1herrera&hide_border=true&background=00000000&ring=00FF41&fire=39D353&currStreakLabel=00FF41&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=30363D" alt="GitHub streak" />
 </p>
 <p align="center">
   <picture>
@@ -109,10 +119,12 @@ class AxelHerrera(models.Model):
 </p>
 
 <!-- ============ FOOTER ============ -->
-<p align="center">
-  <i>Del proceso al código.</i>
-</p>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00A09D,55:714B67,100:2B1B2E" width="100%" alt="" />
+  <code>&gt; del proceso al código_</code>
 </p>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400" alt="" />
+</div>
